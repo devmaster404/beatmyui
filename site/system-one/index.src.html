@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>BeatMyUI: beat the worst UIs on the internet</title>
+<meta name="description" content="A free arcade of famously terrible interfaces from r/badUIbattles, rebuilt so you can try to beat them.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the levels</a>
+<header class="menubar">
+  <div class="wrap">
+    <a class="logo" href="#">{{ICON:cups}}BeatMyUI</a>
+    <nav class="menu" aria-label="Main"><a href="#levels">Levels</a><a class="hide-sm" href="#readme">Read me</a><a class="hide-sm" href="#credits">Credits</a></nav>
+    <span class="status">Concept preview</span>
+    <a class="btn btn-primary" href="#levels">Play</a>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <section class="desk hero" aria-labelledby="hero-h">
+    <div class="win">
+      <div class="win-bar"><span class="box" aria-hidden="true"></span><span class="title">welcome.txt</span></div>
+      <div class="win-body">
+        <div>
+          <h1 id="hero-h">Beat the worst UIs on the internet.</h1>
+          <p>Four famously terrible interfaces from r/badUIbattles, rebuilt so you can actually try them. Pump the volume. Find the delete button. Log in before the box falls over.</p>
+          <div class="cta-row"><a class="btn btn-primary" href="#levels">Play a level</a><a class="btn" href="#credits">See the originals</a></div>
+          <p class="proof">Featured in Shorts with 40M+ combined views. Concept preview: levels are not playable yet.</p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <a class="icon-btn" href="#lv-pump" tabindex="-1">{{ICON:pump}}<span>pump.exe</span></a>
+          <a class="icon-btn" href="#lv-cups" tabindex="-1">{{ICON:cups}}<span>cups.exe</span></a>
+          <a class="icon-btn" href="#lv-login" tabindex="-1">{{ICON:login}}<span>login.exe</span></a>
+          <a class="icon-btn" href="#lv-pass" tabindex="-1">{{ICON:password}}<span>password.exe</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="levels" id="levels" aria-labelledby="levels-h">
+    <h2 id="levels-h">Levels</h2>
+    <div class="lv-grid">
+      <article class="win lv" id="lv-pump"><div class="win-bar"><span class="box" aria-hidden="true"></span><span class="title">pump.exe</span></div>
+        <div class="win-body">{{ICON:pump}}<div><h3>Air-pump volume</h3><p>Pump the handle to turn it up. It slowly leaks back down.</p><p class="meta">Volume · maker not shown</p><a class="btn btn-primary" href="#levels">Open</a></div></div></article>
+      <article class="win lv" id="lv-cups"><div class="win-bar"><span class="box" aria-hidden="true"></span><span class="title">cups.exe</span></div>
+        <div class="win-body">{{ICON:cups}}<div><h3>Remove your account</h3><p>The confirm button is under one of three cups. Keep your eyes on it.</p><p class="meta">Account · by u/Aromatic-Audience</p><a class="btn btn-primary" href="#levels">Open</a></div></div></article>
+      <article class="win lv" id="lv-login"><div class="win-bar"><span class="box" aria-hidden="true"></span><span class="title">login.exe</span></div>
+        <div class="win-body">{{ICON:login}}<div><h3>Tipping login</h3><p>Type your username before the box tips over and takes it with it.</p><p class="meta">Login · by u/4Twiggers</p><a class="btn btn-primary" href="#levels">Open</a></div></div></article>
+      <article class="win lv" id="lv-pass"><div class="win-bar"><span class="box" aria-hidden="true"></span><span class="title">password.exe</span></div>
+        <div class="win-body">{{ICON:password}}<div><h3>Helpful wrong password</h3><p>The error message tells you the right password. Now type it.</p><p class="meta">Password · maker not shown</p><a class="btn btn-primary" href="#levels">Open</a></div></div></article>
+    </div>
+  </section>
+
+  <section class="readme" id="readme" aria-labelledby="readme-h">
+    <div class="win"><div class="win-bar"><span class="box" aria-hidden="true"></span><span class="title">read_me.txt</span></div>
+      <div class="win-body">
+        <h2 id="readme-h">Read me</h2>
+        <ul>
+          <li><b>Every level can be beaten.</b>Awful on purpose, never broken. Each one is tested end to end.</li>
+          <li><b>Nothing you type leaves the page.</b>No accounts, no tracking. That password field is a prop.</li>
+          <li><b>The makers get the credit.</b>Each level names the person who first posted it, when the Short shows their name.</li>
+          <li><b>No score, no shame.</b>Give up whenever you like. The UI was the problem, not you.</li>
+        </ul>
+      </div></div>
+  </section>
+
+  <section class="credits" id="credits" aria-labelledby="credits-h">
+    <div class="win"><div class="win-bar"><span class="box" aria-hidden="true"></span><span class="title">credits</span></div>
+      <div class="win-body">
+        <h2 id="credits-h">Credits</h2>
+        <p class="intro">These started as posts on r/badUIbattles and reached millions through Startup Gag's Shorts. BeatMyUI rebuilds them so they can be played.</p>
+        <table>
+          <thead><tr><th scope="col">Level</th><th scope="col">Original maker</th><th scope="col">Where we saw it</th><th scope="col">Views</th></tr></thead>
+          <tbody>
+            <tr><td>Air-pump volume</td><td>Not shown in the Short</td><td><a href="https://www.youtube.com/shorts/0zfuSBmU4_s">Startup Gag Short</a></td><td class="num">39M</td></tr>
+            <tr><td>Remove your account</td><td>u/Aromatic-Audience</td><td><a href="https://www.youtube.com/shorts/leZiPUVz8cQ">Startup Gag Short</a></td><td class="num">327K</td></tr>
+            <tr><td>Tipping login</td><td>u/4Twiggers</td><td><a href="https://www.youtube.com/shorts/FUM_z-aBJAs">Startup Gag Short</a></td><td class="num">1.3M</td></tr>
+            <tr><td>Helpful wrong password</td><td>Not shown in the Short</td><td><a href="https://www.youtube.com/shorts/1Kplwg-7kqg">Startup Gag Short</a></td><td class="num">323K</td></tr>
+          </tbody>
+        </table>
+      </div></div>
+  </section>
+</main>
+<footer class="statusbar">
+  <div class="wrap">
+    <p>BeatMyUI · concept preview · levels rebuilt from r/badUIbattles posts as featured by Startup Gag; not affiliated with either.</p>
+    <a class="btn btn-primary" href="#levels">Play a level</a>
+  </div>
+</footer>
+</body>
+</html>

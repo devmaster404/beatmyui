@@ -1,0 +1,13 @@
+/* Shared spec-sheet layout; every colour/font comes from the direction's own tokens. */
+.ds-page { padding-top: var(--s-7); padding-bottom: var(--s-9); }
+.ds-title { font: 700 var(--fs-h1)/1.05 var(--font-display); margin: 0 0 var(--s-3); }
+.ds-note { color: var(--ink-muted); max-width: 64ch; }
+.ds-sec { font: 700 var(--fs-h3)/1.2 var(--font-display); margin: var(--s-8) 0 var(--s-4); padding-top: var(--s-4); border-top: 1px solid var(--line-soft); }
+.ds-h { font-size: var(--fs-small); margin: var(--s-5) 0 var(--s-3); }
+.ds-swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: var(--s-4); }
+.ds-sw { margin: 0; } .ds-sw span { display: block; height: 64px; border: 1px solid var(--line-soft); border-radius: 8px; }
+.ds-sw figcaption { font-size: var(--fs-caption); margin-top: var(--s-2); display: grid; } .ds-sw code { color: var(--ink-muted); }
+.ds-type { display: grid; gap: var(--s-1); padding: var(--s-4) 0; border-bottom: 1px solid var(--line-soft); }
+.ds-type code { font-size: var(--fs-caption); color: var(--ink-muted); }
+.ds-space { display: flex; align-items: flex-end; gap: var(--s-3); flex-wrap: wrap; } .ds-space span { height: 24px; background: var(--accent); }
+.ds-row { display: flex; flex-wrap: wrap; gap: var(--s-4); align-items: center; }

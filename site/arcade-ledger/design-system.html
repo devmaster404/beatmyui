@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Arcade Ledger design system</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Pixelify+Sans:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="../ds.css">
+<style>
+.t-h1{font:700 var(--fs-h1)/var(--lh-head) var(--font-display)} .t-h2{font:700 var(--fs-h2)/var(--lh-head) var(--font-display)} .t-h3{font:700 var(--fs-h3)/1.15 var(--font-display)}
+.t-lead{font-size:var(--fs-lead);line-height:1.5} .t-body{font-size:var(--fs-body);line-height:var(--lh-body)} .t-small{font-size:var(--fs-small);line-height:1.5} .t-caption{font-size:var(--fs-caption);line-height:1.4}
+</style>
+</head>
+<body>
+<main class="wrap ds-page" id="ds"
+ data-colors='{"Surfaces":["--bg","--surface","--surface-sunken"],"Text and lines":["--ink","--ink-muted","--line","--line-soft"],"Accent":["--accent","--accent-hover","--accent-soft","--accent-ink"],"Focus":["--focus"]}'
+ data-type="h1:Display 1|h2:Heading 2|h3:Heading 3|lead:Lead paragraph|body:Body text|small:Small text|caption:Caption">
+  <h1 class="ds-title">Arcade Ledger</h1>
+  <p class="ds-note">Toy-shelf tiles with chunky 2px borders and hard offset shadows, Pixelify Sans for display, Manrope for reading. One cabinet-red accent. Signature: tiles lift like arcade buttons and press down on click.</p>
+  <h2 class="ds-sec">1. Colour</h2><div data-slot="colors"></div>
+  <h2 class="ds-sec">2. Type scale</h2><div data-slot="type"></div>
+  <h2 class="ds-sec">3. Space</h2>
+  <div class="ds-space"><span style="width:var(--s-1)"></span><span style="width:var(--s-2)"></span><span style="width:var(--s-3)"></span><span style="width:var(--s-4)"></span><span style="width:var(--s-5)"></span><span style="width:var(--s-6)"></span><span style="width:var(--s-7)"></span><span style="width:var(--s-8)"></span><span style="width:var(--s-9)"></span></div>
+  <p class="ds-note">4 · 8 · 12 · 16 · 24 · 32 · 48 · 64 · 96. Section padding 96 desktop, 64 phone.</p>
+  <h2 class="ds-sec">4. Components</h2>
+  <div class="ds-row"><a class="btn btn-primary" href="#">Play a level</a><a class="btn" href="#">See the originals</a><a class="btn btn-sm btn-primary" href="#">Play</a><span class="tag">Volume</span></div>
+  <div class="grid" style="margin-top:var(--s-6)"><a class="tile" href="#"><div class="tile-art"><svg class="px" viewBox="0 0 16 16" role="img" aria-label="Pixel air pump" shape-rendering="crispEdges"><path class="px-ink" d="M4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM7 0h1v1h-1zM8 0h1v1h-1zM9 0h1v1h-1zM10 0h1v1h-1zM11 0h1v1h-1zM7 1h1v1h-1zM8 1h1v1h-1zM7 2h1v1h-1zM8 2h1v1h-1zM6 3h1v1h-1zM7 3h1v1h-1zM8 3h1v1h-1zM9 3h1v1h-1zM6 4h1v1h-1zM9 4h1v1h-1zM6 5h1v1h-1zM9 5h1v1h-1zM6 6h1v1h-1zM9 6h1v1h-1zM6 7h1v1h-1zM9 7h1v1h-1zM6 8h1v1h-1zM9 8h1v1h-1zM6 9h1v1h-1zM9 9h1v1h-1zM6 10h1v1h-1zM9 10h1v1h-1zM6 11h1v1h-1zM9 11h1v1h-1zM6 12h1v1h-1zM7 12h1v1h-1zM8 12h1v1h-1zM9 12h1v1h-1zM4 13h1v1h-1zM5 13h1v1h-1zM6 13h1v1h-1zM7 13h1v1h-1zM8 13h1v1h-1zM9 13h1v1h-1zM10 13h1v1h-1zM11 13h1v1h-1zM4 14h1v1h-1zM11 14h1v1h-1zM4 15h1v1h-1zM5 15h1v1h-1zM6 15h1v1h-1zM7 15h1v1h-1zM8 15h1v1h-1zM9 15h1v1h-1zM10 15h1v1h-1zM11 15h1v1h-1z"/><path class="px-acc" d="M7 7h1v1h-1zM8 7h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM7 9h1v1h-1zM8 9h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM7 11h1v1h-1zM8 11h1v1h-1z"/></svg></div><div><h3>Level tile</h3><p>Hover lifts 2px, press sinks 2px.</p><span class="tag">Category</span><span class="credit">credit line</span></div></a></div>
+</main>
+<script src="../ds.js"></script>
+</body>
+</html>

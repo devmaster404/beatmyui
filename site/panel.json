@@ -1,0 +1,8 @@
+{"round":"bakeoff-1","blind":{"X":"error-museum","Y":"arcade-ledger","Z":"system-one"},
+ "averages":{"system-one":{"judge":7.25,"owner":7.13,"visitor":6.75,"mean":7.04},
+             "arcade-ledger":{"judge":6.38,"owner":7.25,"visitor":7.25,"mean":6.96},
+             "error-museum":{"judge":7.0,"owner":7.13,"visitor":6.63,"mean":6.92}},
+ "rankings":{"judge":["Z","X","Y"],"owner":["Y","Z","X"],"visitor":["Y","Z","X"]},
+ "winner":"system-one (narrow)",
+ "foldIn":["From Arcade Ledger: compact phone layout and tactile press-down buttons","From Error Museum: clear hierarchy, bigger icon showcase, varied section treatment"],
+ "systemOneMustFix":["Reduce Silkscreen tracking, use it only for short labels; mixed-case headings; fix slashed zero in 40M+","Window only the levels; rules and credits sit differently for hierarchy","Gap between hero CTAs and proof line; remove or repurpose duplicate hero icon grid; equal-width phone CTAs"]}

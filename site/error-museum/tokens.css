@@ -1,0 +1,39 @@
+/* Direction C: Error Museum. A Swiss gallery: each bad UI is an exhibit on a plinth with a placard. */
+:root {
+  --p-wall: #ecece8; --p-plinth: #f8f8f6; --p-ink: #141413; --p-grey-600: #55554f; --p-grey-300: #c4c4bd;
+  --p-orange-500: #ff4f12; --p-orange-700: #c23a07; --p-night: #0f0f0e; --p-night-2: #1b1b19; --p-bone: #ecece8; --p-bone-2: #a3a39b;
+
+  --bg: var(--p-wall); --surface: var(--p-plinth); --surface-sunken: #e2e2dd;
+  --ink: var(--p-ink); --ink-muted: var(--p-grey-600); --line: var(--p-ink); --line-soft: var(--p-grey-300);
+  --accent: var(--p-orange-500); --accent-hover: #ff6a35; --accent-ink: #141413; --accent-text: var(--p-orange-700);
+  --icon-ink: var(--p-ink); --icon-accent: var(--p-orange-500); --focus: var(--p-orange-700);
+
+  --font-display: "Archivo", system-ui, sans-serif;
+  --font-body: "Archivo", system-ui, sans-serif;
+  --fs-caption: 0.8125rem; --fs-small: 0.9375rem; --fs-body: 1.0625rem; --fs-lead: 1.3125rem;
+  --fs-h3: 1.75rem; --fs-h2: clamp(2.25rem, 1.6rem + 2.6vw, 3.75rem); --fs-h1: clamp(3rem, 1.6rem + 6.4vw, 7.5rem);
+  --lh-body: 1.55; --lh-head: 0.98; --wdth-display: 125;
+
+  --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-5: 24px; --s-6: 32px; --s-7: 48px; --s-8: 64px; --s-9: 96px; --s-10: 128px;
+  --section-y: var(--s-8); --gutter: var(--s-4);
+
+  --radius: 0px; --rule: 1px;
+  --ease-out: cubic-bezier(.23, 1, .32, 1); --dur-hover: 200ms; --dur-press: 120ms;
+  --max: 1280px;
+}
+@media (min-width: 768px) { :root { --gutter: var(--s-7); --section-y: var(--s-10); } }
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: var(--p-night); --surface: var(--p-night-2); --surface-sunken: #141413;
+    --ink: var(--p-bone); --ink-muted: var(--p-bone-2); --line: var(--p-bone); --line-soft: #34342f;
+    --accent: #ff6a35; --accent-hover: #ff8659; --accent-ink: #141413; --accent-text: #ff8659;
+    --icon-ink: var(--p-bone); --icon-accent: #ff6a35; --focus: #ff8659;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: var(--p-night); --surface: var(--p-night-2); --surface-sunken: #141413;
+  --ink: var(--p-bone); --ink-muted: var(--p-bone-2); --line: var(--p-bone); --line-soft: #34342f;
+  --accent: #ff6a35; --accent-hover: #ff8659; --accent-ink: #141413; --accent-text: #ff8659;
+  --icon-ink: var(--p-bone); --icon-accent: #ff6a35; --focus: #ff8659;
+}

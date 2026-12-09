@@ -1,0 +1,43 @@
+/* Direction B: System One. A 1-bit desktop: every level is a window, one selection-blue accent. */
+:root {
+  --p-paper: #fbfbf8; --p-ink: #0e0e0e; --p-grey-600: #4a4a47; --p-grey-300: #c9c9c4; --p-grey-100: #ececE8;
+  --p-blue-600: #2440e6; --p-blue-300: #8fa0ff; --p-night: #0b0b0b; --p-night-2: #171716; --p-moon: #f2f2ee; --p-moon-2: #a9a9a3;
+
+  --bg: var(--p-grey-100); --surface: var(--p-paper); --surface-sunken: var(--p-grey-100);
+  --ink: var(--p-ink); --ink-muted: var(--p-grey-600); --line: var(--p-ink); --line-soft: var(--p-grey-300);
+  --accent: var(--p-blue-600); --accent-hover: #1a31b8; --accent-ink: #ffffff; --accent-soft: #dfe4ff;
+  --icon-ink: var(--p-ink); --icon-accent: var(--p-blue-600); --focus: var(--p-blue-600);
+  --dither-a: #d9d9d4; --dither-b: var(--p-grey-100);
+
+  --font-display: "Silkscreen", ui-monospace, monospace;
+  --font-body: "Atkinson Hyperlegible", system-ui, sans-serif;
+  --fs-caption: 0.8125rem; --fs-small: 0.9375rem; --fs-body: 1.0625rem; --fs-lead: 1.1875rem;
+  --fs-h3: 1.125rem; --fs-h2: clamp(1.5rem, 1.2rem + 1.2vw, 2rem); --fs-h1: clamp(2rem, 1.3rem + 3vw, 3.5rem);
+  --lh-body: 1.6; --lh-head: 1.12;
+
+  --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-5: 24px; --s-6: 32px; --s-7: 48px; --s-8: 64px; --s-9: 96px;
+  --section-y: var(--s-8); --gutter: var(--s-4);
+
+  --radius: 0px; --border: 2px; --titlebar: 32px;
+  --shadow-window: 6px 6px 0 var(--line);
+  --ease-out: cubic-bezier(.23, 1, .32, 1); --dur-press: 100ms; --dur-hover: 160ms;
+  --max: 1160px;
+}
+@media (min-width: 768px) { :root { --gutter: var(--s-6); --section-y: var(--s-9); } }
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: var(--p-night); --surface: var(--p-night-2); --surface-sunken: #111110;
+    --ink: var(--p-moon); --ink-muted: var(--p-moon-2); --line: var(--p-moon); --line-soft: #3a3a37;
+    --accent: var(--p-blue-300); --accent-hover: #b3bfff; --accent-ink: #05082a; --accent-soft: #1c2250;
+    --icon-ink: var(--p-moon); --icon-accent: var(--p-blue-300); --focus: var(--p-blue-300);
+    --dither-a: #1d1d1b; --dither-b: var(--p-night);
+  }
+}
+:root[data-theme="dark"] {
+  --bg: var(--p-night); --surface: var(--p-night-2); --surface-sunken: #111110;
+  --ink: var(--p-moon); --ink-muted: var(--p-moon-2); --line: var(--p-moon); --line-soft: #3a3a37;
+  --accent: var(--p-blue-300); --accent-hover: #b3bfff; --accent-ink: #05082a; --accent-soft: #1c2250;
+  --icon-ink: var(--p-moon); --icon-accent: var(--p-blue-300); --focus: var(--p-blue-300);
+  --dither-a: #1d1d1b; --dither-b: var(--p-night);
+}
